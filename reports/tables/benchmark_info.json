@@ -1,0 +1,112 @@
+{
+  "Logistic Regression": {
+    "best_params": {
+      "C": 1.0
+    },
+    "val_AUC": 0.6960721780369141,
+    "train_seconds": 1.085260999854654,
+    "n_iterations": null,
+    "tuning_seconds": 1.925881417002529,
+    "threshold": 0.1622791439294815,
+    "test_inference_seconds": 0.011793625075370073,
+    "model_size_mb": 0.004921,
+    "family": "Linear baseline"
+  },
+  "PCA + Logistic Regression": {
+    "best_params": {
+      "n_components": 0.95
+    },
+    "val_AUC": 0.6920271270925876,
+    "train_seconds": 0.5929471659474075,
+    "n_iterations": null,
+    "tuning_seconds": 1.4498102911747992,
+    "n_components": 87,
+    "threshold": 0.16619731485843658,
+    "test_inference_seconds": 0.018447875045239925,
+    "model_size_mb": 0.054216,
+    "family": "PCA"
+  },
+  "Decision Tree": {
+    "best_params": {
+      "max_depth": 6,
+      "min_samples_leaf": 200
+    },
+    "val_AUC": 0.6752521029252364,
+    "train_seconds": 4.6570972092449665,
+    "n_iterations": null,
+    "tuning_seconds": 59.31557483365759,
+    "threshold": 0.1609907120743034,
+    "test_inference_seconds": 0.011242416687309742,
+    "model_size_mb": 0.010985,
+    "family": "Single tree"
+  },
+  "Random Forest": {
+    "best_params": {
+      "max_depth": 16,
+      "min_samples_leaf": 20
+    },
+    "val_AUC": 0.694645176630805,
+    "train_seconds": 47.5603531668894,
+    "n_iterations": null,
+    "tuning_seconds": 101.95392445893958,
+    "threshold": 0.1776555913551622,
+    "test_inference_seconds": 0.4323315001092851,
+    "model_size_mb": 132.092294,
+    "family": "Bagging ensemble"
+  },
+  "AdaBoost": {
+    "best_params": null,
+    "val_AUC": 0.6924107242135966,
+    "train_seconds": 142.6600016253069,
+    "n_iterations": 250,
+    "tuning_seconds": 142.6600016253069,
+    "threshold": 0.3462211248905282,
+    "test_inference_seconds": 0.7222116668708622,
+    "model_size_mb": 0.222513,
+    "family": "Boosting"
+  },
+  "Gradient Boosting": {
+    "best_params": null,
+    "val_AUC": 0.6986428594715987,
+    "train_seconds": 71.00316033419222,
+    "n_iterations": 197,
+    "tuning_seconds": 71.00316033419222,
+    "threshold": 0.16523976415029148,
+    "test_inference_seconds": 0.16982145886868238,
+    "model_size_mb": 0.270711,
+    "family": "Boosting"
+  },
+  "XGBoost": {
+    "best_params": null,
+    "val_AUC": 0.7045909046625133,
+    "train_seconds": 18.23104933416471,
+    "n_iterations": 672,
+    "tuning_seconds": 18.23104933416471,
+    "threshold": 0.1750883311033249,
+    "test_inference_seconds": 0.06276416731998324,
+    "model_size_mb": 1.906839,
+    "family": "Boosting"
+  },
+  "LightGBM": {
+    "best_params": null,
+    "val_AUC": 0.7050436876676669,
+    "train_seconds": 19.200835375115275,
+    "n_iterations": 935,
+    "tuning_seconds": 19.200835375115275,
+    "threshold": 0.17968114209070626,
+    "test_inference_seconds": 0.5546153327450156,
+    "model_size_mb": 3.329661,
+    "family": "Boosting"
+  },
+  "CatBoost": {
+    "best_params": null,
+    "val_AUC": 0.7053762625415191,
+    "train_seconds": 38.78537137480453,
+    "n_iterations": 1185,
+    "tuning_seconds": 38.78537137480453,
+    "threshold": 0.17281241287140742,
+    "test_inference_seconds": 0.04654295789077878,
+    "model_size_mb": 1.824426,
+    "family": "Boosting"
+  }
+}
