@@ -1,0 +1,1126 @@
+model,feature,value,mean_pd
+Logistic Regression,int_rate,5.32,0.14535726606845856
+Logistic Regression,int_rate,6.89,0.14672794938087463
+Logistic Regression,int_rate,7.69,0.14735449850559235
+Logistic Regression,int_rate,8.18,0.14776559174060822
+Logistic Regression,int_rate,9.16,0.1486278921365738
+Logistic Regression,int_rate,9.8,0.14921224117279053
+Logistic Regression,int_rate,10.78,0.1500764787197113
+Logistic Regression,int_rate,11.47,0.15072134137153625
+Logistic Regression,int_rate,11.99,0.1512874811887741
+Logistic Regression,int_rate,12.49,0.15166953206062317
+Logistic Regression,int_rate,12.99,0.15199770033359528
+Logistic Regression,int_rate,13.66,0.1525220423936844
+Logistic Regression,int_rate,14.31,0.15308593213558197
+Logistic Regression,int_rate,15.1,0.15384303033351898
+Logistic Regression,int_rate,15.99,0.15472382307052612
+Logistic Regression,int_rate,17.27,0.1562226563692093
+Logistic Regression,int_rate,18.75,0.15767626464366913
+Logistic Regression,int_rate,22.2,0.16069480776786804
+Logistic Regression,fico_score,662.0,0.16687051951885223
+Logistic Regression,fico_score,667.0,0.16430418193340302
+Logistic Regression,fico_score,672.0,0.16200919449329376
+Logistic Regression,fico_score,677.0,0.15949775278568268
+Logistic Regression,fico_score,682.0,0.15710845589637756
+Logistic Regression,fico_score,687.0,0.15487156808376312
+Logistic Regression,fico_score,692.0,0.15269191563129425
+Logistic Regression,fico_score,697.0,0.15047773718833923
+Logistic Regression,fico_score,702.0,0.14838436245918274
+Logistic Regression,fico_score,707.0,0.1460978239774704
+Logistic Regression,fico_score,712.0,0.1437273770570755
+Logistic Regression,fico_score,722.0,0.13941951096057892
+Logistic Regression,fico_score,732.0,0.13520045578479767
+Logistic Regression,fico_score,747.0,0.12880106270313263
+Logistic Regression,fico_score,782.0,0.11458584666252136
+Logistic Regression,dti,2.688599999999999,0.12679146230220795
+Logistic Regression,dti,6.13,0.13243815302848816
+Logistic Regression,dti,8.11,0.13572925329208374
+Logistic Regression,dti,9.82,0.1386076807975769
+Logistic Regression,dti,11.28,0.14089955389499664
+Logistic Regression,dti,12.62,0.14288857579231262
+Logistic Regression,dti,13.98,0.1455148160457611
+Logistic Regression,dti,15.26,0.14769728481769562
+Logistic Regression,dti,16.56,0.14970646798610687
+Logistic Regression,dti,17.78354117647059,0.15168282389640808
+Logistic Regression,dti,19.16,0.15418016910552979
+Logistic Regression,dti,20.52,0.15663723647594452
+Logistic Regression,dti,21.98478823529412,0.15925247967243195
+Logistic Regression,dti,23.67,0.162108913064003
+Logistic Regression,dti,25.4,0.16529284417629242
+Logistic Regression,dti,27.53,0.1689654290676117
+Logistic Regression,dti,30.133117647058814,0.173935666680336
+Logistic Regression,dti,34.87019999999999,0.18302075564861298
+Logistic Regression,annual_inc,20141.835399999996,0.15194770693778992
+Logistic Regression,annual_inc,30000.0,0.1521185338497162
+Logistic Regression,annual_inc,35000.0,0.15220056474208832
+Logistic Regression,annual_inc,40000.0,0.15228867530822754
+Logistic Regression,annual_inc,44932.45294117646,0.15242670476436615
+Logistic Regression,annual_inc,48000.0,0.15247789025306702
+Logistic Regression,annual_inc,51696.0588235294,0.15253686904907227
+Logistic Regression,annual_inc,55000.0,0.1526222825050354
+Logistic Regression,annual_inc,60000.0,0.15272314846515656
+Logistic Regression,annual_inc,65000.0,0.152756005525589
+Logistic Regression,annual_inc,70000.0,0.1528647094964981
+Logistic Regression,annual_inc,75000.0,0.15295369923114777
+Logistic Regression,annual_inc,80000.0,0.15301960706710815
+Logistic Regression,annual_inc,87500.0,0.15311777591705322
+Logistic Regression,annual_inc,96000.0,0.153171107172966
+Logistic Regression,annual_inc,110000.0,0.15330363810062408
+Logistic Regression,annual_inc,130000.0,0.15357224643230438
+Logistic Regression,annual_inc,192009.99999999977,0.1547023504972458
+Logistic Regression,term_months,36.0,0.1496245115995407
+Logistic Regression,term_months,60.0,0.1793350875377655
+Logistic Regression,loan_to_income,0.03636363636363636,0.0875270813703537
+Logistic Regression,loan_to_income,0.06666666666666667,0.0972752720117569
+Logistic Regression,loan_to_income,0.08620689655172414,0.1044059544801712
+Logistic Regression,loan_to_income,0.10063335046567697,0.10981883853673935
+Logistic Regression,loan_to_income,0.11764705882352941,0.11606904864311218
+Logistic Regression,loan_to_income,0.13333333333333333,0.12201178818941116
+Logistic Regression,loan_to_income,0.1488095238095238,0.1286325305700302
+Logistic Regression,loan_to_income,0.16470588235294117,0.1354389786720276
+Logistic Regression,loan_to_income,0.18181818181818182,0.14295154809951782
+Logistic Regression,loan_to_income,0.19943952062430323,0.15062977373600006
+Logistic Regression,loan_to_income,0.21428571428571427,0.15740364789962769
+Logistic Regression,loan_to_income,0.23333333333333334,0.16667836904525757
+Logistic Regression,loan_to_income,0.25136363636363634,0.17512589693069458
+Logistic Regression,loan_to_income,0.27906976744186046,0.18888862431049347
+Logistic Regression,loan_to_income,0.3062366446578631,0.20347853004932404
+Logistic Regression,loan_to_income,0.33979270287108665,0.2212998867034912
+Logistic Regression,loan_to_income,0.3845523594053005,0.24599045515060425
+Logistic Regression,loan_to_income,0.4468246753246752,0.28202342987060547
+Logistic Regression,credit_history_months,53.0,0.13565003871917725
+Logistic Regression,credit_history_months,84.0,0.139545738697052
+Logistic Regression,credit_history_months,103.0,0.14194859564304352
+Logistic Regression,credit_history_months,119.0,0.144070565700531
+Logistic Regression,credit_history_months,132.0,0.14573514461517334
+Logistic Regression,credit_history_months,141.0,0.1468428522348404
+Logistic Regression,credit_history_months,151.0,0.14811550080776215
+Logistic Regression,credit_history_months,160.0,0.14909684658050537
+Logistic Regression,credit_history_months,170.0,0.15022090077400208
+Logistic Regression,credit_history_months,182.0,0.1515854150056839
+Logistic Regression,credit_history_months,194.0,0.15303798019886017
+Logistic Regression,credit_history_months,208.0,0.15496502816677094
+Logistic Regression,credit_history_months,224.0,0.15709428489208221
+Logistic Regression,credit_history_months,242.0,0.1596023589372635
+Logistic Regression,credit_history_months,264.0,0.16241078078746796
+Logistic Regression,credit_history_months,296.0,0.16700617969036102
+Logistic Regression,credit_history_months,337.0,0.17248263955116272
+Logistic Regression,credit_history_months,438.0,0.18616414070129395
+Logistic Regression,revol_util,5.6,0.14975620806217194
+Logistic Regression,revol_util,18.0,0.1504390686750412
+Logistic Regression,revol_util,25.84658823529412,0.1509466916322708
+Logistic Regression,revol_util,31.7,0.1512840837240219
+Logistic Regression,revol_util,36.1,0.15152834355831146
+Logistic Regression,revol_util,40.7,0.15177422761917114
+Logistic Regression,revol_util,44.9,0.15200352668762207
+Logistic Regression,revol_util,49.10305882352941,0.152318075299263
+Logistic Regression,revol_util,52.834352941176434,0.1525440216064453
+Logistic Regression,revol_util,56.6,0.15277084708213806
+Logistic Regression,revol_util,60.4,0.15292872488498688
+Logistic Regression,revol_util,64.2,0.1530923843383789
+Logistic Regression,revol_util,68.5,0.15331658720970154
+Logistic Regression,revol_util,72.9,0.153569296002388
+Logistic Regression,revol_util,77.7,0.15396130084991455
+Logistic Regression,revol_util,82.8,0.15422409772872925
+Logistic Regression,revol_util,88.48470588235287,0.1544915735721588
+Logistic Regression,revol_util,96.3,0.15492337942123413
+PCA + Logistic Regression,int_rate,5.32,0.12566716969013214
+PCA + Logistic Regression,int_rate,6.89,0.13104277849197388
+PCA + Logistic Regression,int_rate,7.69,0.13350826501846313
+PCA + Logistic Regression,int_rate,8.18,0.13520947098731995
+PCA + Logistic Regression,int_rate,9.16,0.13837555050849915
+PCA + Logistic Regression,int_rate,9.8,0.14057913422584534
+PCA + Logistic Regression,int_rate,10.78,0.14400054514408112
+PCA + Logistic Regression,int_rate,11.47,0.1464798003435135
+PCA + Logistic Regression,int_rate,11.99,0.14827412366867065
+PCA + Logistic Regression,int_rate,12.49,0.15021397173404694
+PCA + Logistic Regression,int_rate,12.99,0.1519504189491272
+PCA + Logistic Regression,int_rate,13.66,0.1542888730764389
+PCA + Logistic Regression,int_rate,14.31,0.15662147104740143
+PCA + Logistic Regression,int_rate,15.1,0.1594710350036621
+PCA + Logistic Regression,int_rate,15.99,0.16257129609584808
+PCA + Logistic Regression,int_rate,17.27,0.16724705696105957
+PCA + Logistic Regression,int_rate,18.75,0.17301446199417114
+PCA + Logistic Regression,int_rate,22.2,0.18594230711460114
+PCA + Logistic Regression,fico_score,662.0,0.15873168408870697
+PCA + Logistic Regression,fico_score,667.0,0.15770955383777618
+PCA + Logistic Regression,fico_score,672.0,0.1567167490720749
+PCA + Logistic Regression,fico_score,677.0,0.15570969879627228
+PCA + Logistic Regression,fico_score,682.0,0.1546519696712494
+PCA + Logistic Regression,fico_score,687.0,0.1535840928554535
+PCA + Logistic Regression,fico_score,692.0,0.15262308716773987
+PCA + Logistic Regression,fico_score,697.0,0.15174396336078644
+PCA + Logistic Regression,fico_score,702.0,0.15084600448608398
+PCA + Logistic Regression,fico_score,707.0,0.14996813237667084
+PCA + Logistic Regression,fico_score,712.0,0.1489947885274887
+PCA + Logistic Regression,fico_score,722.0,0.14698657393455505
+PCA + Logistic Regression,fico_score,732.0,0.14509858191013336
+PCA + Logistic Regression,fico_score,747.0,0.14223341643810272
+PCA + Logistic Regression,fico_score,782.0,0.1358220875263214
+PCA + Logistic Regression,dti,2.688599999999999,0.1356951743364334
+PCA + Logistic Regression,dti,6.13,0.13913632929325104
+PCA + Logistic Regression,dti,8.11,0.14149916172027588
+PCA + Logistic Regression,dti,9.82,0.14339947700500488
+PCA + Logistic Regression,dti,11.28,0.14503559470176697
+PCA + Logistic Regression,dti,12.62,0.14642834663391113
+PCA + Logistic Regression,dti,13.98,0.1480688899755478
+PCA + Logistic Regression,dti,15.26,0.1494670808315277
+PCA + Logistic Regression,dti,16.56,0.15097318589687347
+PCA + Logistic Regression,dti,17.78354117647059,0.1525852531194687
+PCA + Logistic Regression,dti,19.16,0.15423059463500977
+PCA + Logistic Regression,dti,20.52,0.15584248304367065
+PCA + Logistic Regression,dti,21.98478823529412,0.15731774270534515
+PCA + Logistic Regression,dti,23.67,0.15920041501522064
+PCA + Logistic Regression,dti,25.4,0.16113314032554626
+PCA + Logistic Regression,dti,27.53,0.16344793140888214
+PCA + Logistic Regression,dti,30.133117647058814,0.16642655432224274
+PCA + Logistic Regression,dti,34.87019999999999,0.17257320880889893
+PCA + Logistic Regression,annual_inc,20141.835399999996,0.15615352988243103
+PCA + Logistic Regression,annual_inc,30000.0,0.15547877550125122
+PCA + Logistic Regression,annual_inc,35000.0,0.15511003136634827
+PCA + Logistic Regression,annual_inc,40000.0,0.15471413731575012
+PCA + Logistic Regression,annual_inc,44932.45294117646,0.15431173145771027
+PCA + Logistic Regression,annual_inc,48000.0,0.1539967656135559
+PCA + Logistic Regression,annual_inc,51696.0588235294,0.15376587212085724
+PCA + Logistic Regression,annual_inc,55000.0,0.15351541340351105
+PCA + Logistic Regression,annual_inc,60000.0,0.1531825065612793
+PCA + Logistic Regression,annual_inc,65000.0,0.15271128714084625
+PCA + Logistic Regression,annual_inc,70000.0,0.15238650143146515
+PCA + Logistic Regression,annual_inc,75000.0,0.15211740136146545
+PCA + Logistic Regression,annual_inc,80000.0,0.1517050713300705
+PCA + Logistic Regression,annual_inc,87500.0,0.15124410390853882
+PCA + Logistic Regression,annual_inc,96000.0,0.1505708247423172
+PCA + Logistic Regression,annual_inc,110000.0,0.14961311221122742
+PCA + Logistic Regression,annual_inc,130000.0,0.14811919629573822
+PCA + Logistic Regression,annual_inc,192009.99999999977,0.14410799741744995
+PCA + Logistic Regression,term_months,36.0,0.1485418975353241
+PCA + Logistic Regression,term_months,60.0,0.18695832788944244
+PCA + Logistic Regression,loan_to_income,0.03636363636363636,0.1403494030237198
+PCA + Logistic Regression,loan_to_income,0.06666666666666667,0.14236342906951904
+PCA + Logistic Regression,loan_to_income,0.08620689655172414,0.14370466768741608
+PCA + Logistic Regression,loan_to_income,0.10063335046567697,0.14468196034431458
+PCA + Logistic Regression,loan_to_income,0.11764705882352941,0.1459612250328064
+PCA + Logistic Regression,loan_to_income,0.13333333333333333,0.14712923765182495
+PCA + Logistic Regression,loan_to_income,0.1488095238095238,0.14819200336933136
+PCA + Logistic Regression,loan_to_income,0.16470588235294117,0.14931564033031464
+PCA + Logistic Regression,loan_to_income,0.18181818181818182,0.15055011212825775
+PCA + Logistic Regression,loan_to_income,0.19943952062430323,0.15187568962574005
+PCA + Logistic Regression,loan_to_income,0.21428571428571427,0.15315549075603485
+PCA + Logistic Regression,loan_to_income,0.23333333333333334,0.1545833796262741
+PCA + Logistic Regression,loan_to_income,0.25136363636363634,0.15577587485313416
+PCA + Logistic Regression,loan_to_income,0.27906976744186046,0.15775422751903534
+PCA + Logistic Regression,loan_to_income,0.3062366446578631,0.15989504754543304
+PCA + Logistic Regression,loan_to_income,0.33979270287108665,0.16221411526203156
+PCA + Logistic Regression,loan_to_income,0.3845523594053005,0.16581636667251587
+PCA + Logistic Regression,loan_to_income,0.4468246753246752,0.17082104086875916
+PCA + Logistic Regression,credit_history_months,53.0,0.15599359571933746
+PCA + Logistic Regression,credit_history_months,84.0,0.15512050688266754
+PCA + Logistic Regression,credit_history_months,103.0,0.15462449193000793
+PCA + Logistic Regression,credit_history_months,119.0,0.15416942536830902
+PCA + Logistic Regression,credit_history_months,132.0,0.15381300449371338
+PCA + Logistic Regression,credit_history_months,141.0,0.15361928939819336
+PCA + Logistic Regression,credit_history_months,151.0,0.15340574085712433
+PCA + Logistic Regression,credit_history_months,160.0,0.15313412249088287
+PCA + Logistic Regression,credit_history_months,170.0,0.15297943353652954
+PCA + Logistic Regression,credit_history_months,182.0,0.1526309847831726
+PCA + Logistic Regression,credit_history_months,194.0,0.15224689245224
+PCA + Logistic Regression,credit_history_months,208.0,0.1519654542207718
+PCA + Logistic Regression,credit_history_months,224.0,0.15162548422813416
+PCA + Logistic Regression,credit_history_months,242.0,0.15123705565929413
+PCA + Logistic Regression,credit_history_months,264.0,0.15082398056983948
+PCA + Logistic Regression,credit_history_months,296.0,0.1500018686056137
+PCA + Logistic Regression,credit_history_months,337.0,0.14895612001419067
+PCA + Logistic Regression,credit_history_months,438.0,0.1467319279909134
+PCA + Logistic Regression,revol_util,5.6,0.14647135138511658
+PCA + Logistic Regression,revol_util,18.0,0.1480361521244049
+PCA + Logistic Regression,revol_util,25.84658823529412,0.14902228116989136
+PCA + Logistic Regression,revol_util,31.7,0.14963595569133759
+PCA + Logistic Regression,revol_util,36.1,0.15021394193172455
+PCA + Logistic Regression,revol_util,40.7,0.15086178481578827
+PCA + Logistic Regression,revol_util,44.9,0.151331827044487
+PCA + Logistic Regression,revol_util,49.10305882352941,0.15189190208911896
+PCA + Logistic Regression,revol_util,52.834352941176434,0.1522781401872635
+PCA + Logistic Regression,revol_util,56.6,0.15263138711452484
+PCA + Logistic Regression,revol_util,60.4,0.15302406251430511
+PCA + Logistic Regression,revol_util,64.2,0.15345631539821625
+PCA + Logistic Regression,revol_util,68.5,0.1540188044309616
+PCA + Logistic Regression,revol_util,72.9,0.15469631552696228
+PCA + Logistic Regression,revol_util,77.7,0.15525111556053162
+PCA + Logistic Regression,revol_util,82.8,0.15595437586307526
+PCA + Logistic Regression,revol_util,88.48470588235287,0.15665581822395325
+PCA + Logistic Regression,revol_util,96.3,0.15770180523395538
+Decision Tree,int_rate,5.32,0.15188442061109264
+Decision Tree,int_rate,6.89,0.15188442061109264
+Decision Tree,int_rate,7.69,0.15188442061109264
+Decision Tree,int_rate,8.18,0.15188442061109264
+Decision Tree,int_rate,9.16,0.15188442061109264
+Decision Tree,int_rate,9.8,0.15188442061109264
+Decision Tree,int_rate,10.78,0.15188442061109264
+Decision Tree,int_rate,11.47,0.15188442061109264
+Decision Tree,int_rate,11.99,0.15188442061109264
+Decision Tree,int_rate,12.49,0.15188442061109264
+Decision Tree,int_rate,12.99,0.15188442061109264
+Decision Tree,int_rate,13.66,0.15188442061109264
+Decision Tree,int_rate,14.31,0.15188442061109264
+Decision Tree,int_rate,15.1,0.15188442061109264
+Decision Tree,int_rate,15.99,0.15188442061109264
+Decision Tree,int_rate,17.27,0.15188442061109264
+Decision Tree,int_rate,18.75,0.15188442061109264
+Decision Tree,int_rate,22.2,0.15188442061109264
+Decision Tree,fico_score,662.0,0.15326634386667615
+Decision Tree,fico_score,667.0,0.15326634386667615
+Decision Tree,fico_score,672.0,0.15326634386667615
+Decision Tree,fico_score,677.0,0.15326634386667615
+Decision Tree,fico_score,682.0,0.15326634386667615
+Decision Tree,fico_score,687.0,0.15326634386667615
+Decision Tree,fico_score,692.0,0.15326634386667615
+Decision Tree,fico_score,697.0,0.15326634386667615
+Decision Tree,fico_score,702.0,0.15326634386667615
+Decision Tree,fico_score,707.0,0.15326634386667615
+Decision Tree,fico_score,712.0,0.15326634386667615
+Decision Tree,fico_score,722.0,0.15326634386667615
+Decision Tree,fico_score,732.0,0.15326634386667615
+Decision Tree,fico_score,747.0,0.1513422607828094
+Decision Tree,fico_score,782.0,0.14895813537260066
+Decision Tree,dti,2.688599999999999,0.15088536820161735
+Decision Tree,dti,6.13,0.15088536820161735
+Decision Tree,dti,8.11,0.15088536820161735
+Decision Tree,dti,9.82,0.15088536820161735
+Decision Tree,dti,11.28,0.15088536820161735
+Decision Tree,dti,12.62,0.15088536820161735
+Decision Tree,dti,13.98,0.15088536820161735
+Decision Tree,dti,15.26,0.15088536820161735
+Decision Tree,dti,16.56,0.15088536820161735
+Decision Tree,dti,17.78354117647059,0.15088536820161735
+Decision Tree,dti,19.16,0.15088536820161735
+Decision Tree,dti,20.52,0.1526930033027988
+Decision Tree,dti,21.98478823529412,0.1526930033027988
+Decision Tree,dti,23.67,0.1526930033027988
+Decision Tree,dti,25.4,0.1537123324559532
+Decision Tree,dti,27.53,0.15657247191870444
+Decision Tree,dti,30.133117647058814,0.15657247191870444
+Decision Tree,dti,34.87019999999999,0.15657247191870444
+Decision Tree,annual_inc,20141.835399999996,0.15861527244339546
+Decision Tree,annual_inc,30000.0,0.15861527244339546
+Decision Tree,annual_inc,35000.0,0.15861527244339546
+Decision Tree,annual_inc,40000.0,0.15861527244339546
+Decision Tree,annual_inc,44932.45294117646,0.15447850481740413
+Decision Tree,annual_inc,48000.0,0.15447850481740413
+Decision Tree,annual_inc,51696.0588235294,0.15376476013640988
+Decision Tree,annual_inc,55000.0,0.15376476013640988
+Decision Tree,annual_inc,60000.0,0.15376476013640988
+Decision Tree,annual_inc,65000.0,0.15376476013640988
+Decision Tree,annual_inc,70000.0,0.1500228506581541
+Decision Tree,annual_inc,75000.0,0.1500228506581541
+Decision Tree,annual_inc,80000.0,0.14897759448489023
+Decision Tree,annual_inc,87500.0,0.14897759448489023
+Decision Tree,annual_inc,96000.0,0.14897759448489023
+Decision Tree,annual_inc,110000.0,0.14897759448489023
+Decision Tree,annual_inc,130000.0,0.14897759448489023
+Decision Tree,annual_inc,192009.99999999977,0.14897759448489023
+Decision Tree,term_months,36.0,0.15199688110562384
+Decision Tree,term_months,60.0,0.15199688110562384
+Decision Tree,loan_to_income,0.03636363636363636,0.14680423547473834
+Decision Tree,loan_to_income,0.06666666666666667,0.14680423547473834
+Decision Tree,loan_to_income,0.08620689655172414,0.14680423547473834
+Decision Tree,loan_to_income,0.10063335046567697,0.14995110663102354
+Decision Tree,loan_to_income,0.11764705882352941,0.14995110663102354
+Decision Tree,loan_to_income,0.13333333333333333,0.14995110663102354
+Decision Tree,loan_to_income,0.1488095238095238,0.14995110663102354
+Decision Tree,loan_to_income,0.16470588235294117,0.14995110663102354
+Decision Tree,loan_to_income,0.18181818181818182,0.14995110663102354
+Decision Tree,loan_to_income,0.19943952062430323,0.14995110663102354
+Decision Tree,loan_to_income,0.21428571428571427,0.15613409289958716
+Decision Tree,loan_to_income,0.23333333333333334,0.15613409289958716
+Decision Tree,loan_to_income,0.25136363636363634,0.15613409289958716
+Decision Tree,loan_to_income,0.27906976744186046,0.15613409289958716
+Decision Tree,loan_to_income,0.3062366446578631,0.15613409289958716
+Decision Tree,loan_to_income,0.33979270287108665,0.15613409289958716
+Decision Tree,loan_to_income,0.3845523594053005,0.15613409289958716
+Decision Tree,loan_to_income,0.4468246753246752,0.15613409289958716
+Decision Tree,credit_history_months,53.0,0.15199688110562384
+Decision Tree,credit_history_months,84.0,0.15199688110562384
+Decision Tree,credit_history_months,103.0,0.15199688110562384
+Decision Tree,credit_history_months,119.0,0.15199688110562384
+Decision Tree,credit_history_months,132.0,0.15199688110562384
+Decision Tree,credit_history_months,141.0,0.15199688110562384
+Decision Tree,credit_history_months,151.0,0.15199688110562384
+Decision Tree,credit_history_months,160.0,0.15199688110562384
+Decision Tree,credit_history_months,170.0,0.15199688110562384
+Decision Tree,credit_history_months,182.0,0.15199688110562384
+Decision Tree,credit_history_months,194.0,0.15199688110562384
+Decision Tree,credit_history_months,208.0,0.15199688110562384
+Decision Tree,credit_history_months,224.0,0.15199688110562384
+Decision Tree,credit_history_months,242.0,0.15199688110562384
+Decision Tree,credit_history_months,264.0,0.15199688110562384
+Decision Tree,credit_history_months,296.0,0.15199688110562384
+Decision Tree,credit_history_months,337.0,0.15199688110562384
+Decision Tree,credit_history_months,438.0,0.15199688110562384
+Decision Tree,revol_util,5.6,0.15199688110562384
+Decision Tree,revol_util,18.0,0.15199688110562384
+Decision Tree,revol_util,25.84658823529412,0.15199688110562384
+Decision Tree,revol_util,31.7,0.15199688110562384
+Decision Tree,revol_util,36.1,0.15199688110562384
+Decision Tree,revol_util,40.7,0.15199688110562384
+Decision Tree,revol_util,44.9,0.15199688110562384
+Decision Tree,revol_util,49.10305882352941,0.15199688110562384
+Decision Tree,revol_util,52.834352941176434,0.15199688110562384
+Decision Tree,revol_util,56.6,0.15199688110562384
+Decision Tree,revol_util,60.4,0.15199688110562384
+Decision Tree,revol_util,64.2,0.15199688110562384
+Decision Tree,revol_util,68.5,0.15199688110562384
+Decision Tree,revol_util,72.9,0.15199688110562384
+Decision Tree,revol_util,77.7,0.15199688110562384
+Decision Tree,revol_util,82.8,0.15199688110562384
+Decision Tree,revol_util,88.48470588235287,0.15199688110562384
+Decision Tree,revol_util,96.3,0.15199688110562384
+Random Forest,int_rate,5.32,0.13202869393628533
+Random Forest,int_rate,6.89,0.13216246026734155
+Random Forest,int_rate,7.69,0.1332378099748495
+Random Forest,int_rate,8.18,0.13491365197425162
+Random Forest,int_rate,9.16,0.13673420274484221
+Random Forest,int_rate,9.8,0.14092340395156766
+Random Forest,int_rate,10.78,0.14286408406385073
+Random Forest,int_rate,11.47,0.145649171027912
+Random Forest,int_rate,11.99,0.14764318461750883
+Random Forest,int_rate,12.49,0.14983084336641983
+Random Forest,int_rate,12.99,0.15389473254178884
+Random Forest,int_rate,13.66,0.15864623502366795
+Random Forest,int_rate,14.31,0.16136652424279774
+Random Forest,int_rate,15.1,0.16352745142810185
+Random Forest,int_rate,15.99,0.16648722671485947
+Random Forest,int_rate,17.27,0.17111228072730988
+Random Forest,int_rate,18.75,0.17600674009610603
+Random Forest,int_rate,22.2,0.184212785278182
+Random Forest,fico_score,662.0,0.15778556588560125
+Random Forest,fico_score,667.0,0.15638431086812632
+Random Forest,fico_score,672.0,0.155399569429066
+Random Forest,fico_score,677.0,0.1547938936535934
+Random Forest,fico_score,682.0,0.15435726582978188
+Random Forest,fico_score,687.0,0.15384925397840252
+Random Forest,fico_score,692.0,0.1531425585822024
+Random Forest,fico_score,697.0,0.15189018778680594
+Random Forest,fico_score,702.0,0.14984216272891585
+Random Forest,fico_score,707.0,0.14802408465910336
+Random Forest,fico_score,712.0,0.14735103012954992
+Random Forest,fico_score,722.0,0.14567406365992644
+Random Forest,fico_score,732.0,0.14578391790569667
+Random Forest,fico_score,747.0,0.1453605472215599
+Random Forest,fico_score,782.0,0.1435030180883121
+Random Forest,dti,2.688599999999999,0.14415478670688905
+Random Forest,dti,6.13,0.1432195770842481
+Random Forest,dti,8.11,0.14349878821637366
+Random Forest,dti,9.82,0.14380860323701536
+Random Forest,dti,11.28,0.14412004761017386
+Random Forest,dti,12.62,0.14481430177548718
+Random Forest,dti,13.98,0.14582135817877823
+Random Forest,dti,15.26,0.14724203138024222
+Random Forest,dti,16.56,0.14843348831169526
+Random Forest,dti,17.78354117647059,0.14976512555701685
+Random Forest,dti,19.16,0.15201564487840608
+Random Forest,dti,20.52,0.15417438019283847
+Random Forest,dti,21.98478823529412,0.15756734684696325
+Random Forest,dti,23.67,0.15923708326389574
+Random Forest,dti,25.4,0.16084610877351538
+Random Forest,dti,27.53,0.16215467292707145
+Random Forest,dti,30.133117647058814,0.16451983608307047
+Random Forest,dti,34.87019999999999,0.16774985163895825
+Random Forest,annual_inc,20141.835399999996,0.16417209735436952
+Random Forest,annual_inc,30000.0,0.16119830500603644
+Random Forest,annual_inc,35000.0,0.15976657137951278
+Random Forest,annual_inc,40000.0,0.15745655395947933
+Random Forest,annual_inc,44932.45294117646,0.15594910662163364
+Random Forest,annual_inc,48000.0,0.15481318346382658
+Random Forest,annual_inc,51696.0588235294,0.15332225194935103
+Random Forest,annual_inc,55000.0,0.15284613107913747
+Random Forest,annual_inc,60000.0,0.1521672922435871
+Random Forest,annual_inc,65000.0,0.1510885767071424
+Random Forest,annual_inc,70000.0,0.1505862400004011
+Random Forest,annual_inc,75000.0,0.1494572968971739
+Random Forest,annual_inc,80000.0,0.14892886494263793
+Random Forest,annual_inc,87500.0,0.1475273998549722
+Random Forest,annual_inc,96000.0,0.1472336951366153
+Random Forest,annual_inc,110000.0,0.1470722661603086
+Random Forest,annual_inc,130000.0,0.14749320638337773
+Random Forest,annual_inc,192009.99999999977,0.14885574078931743
+Random Forest,term_months,36.0,0.1490898463175467
+Random Forest,term_months,60.0,0.1706542632830693
+Random Forest,loan_to_income,0.03636363636363636,0.1444069311815631
+Random Forest,loan_to_income,0.06666666666666667,0.145002164981626
+Random Forest,loan_to_income,0.08620689655172414,0.14559544756318732
+Random Forest,loan_to_income,0.10063335046567697,0.1459730172151807
+Random Forest,loan_to_income,0.11764705882352941,0.14638295771653437
+Random Forest,loan_to_income,0.13333333333333333,0.1466733490278563
+Random Forest,loan_to_income,0.1488095238095238,0.14711850474984928
+Random Forest,loan_to_income,0.16470588235294117,0.14781523473856836
+Random Forest,loan_to_income,0.18181818181818182,0.14898519070241958
+Random Forest,loan_to_income,0.19943952062430323,0.15085365265255218
+Random Forest,loan_to_income,0.21428571428571427,0.15168686193080905
+Random Forest,loan_to_income,0.23333333333333334,0.1532756857025084
+Random Forest,loan_to_income,0.25136363636363634,0.15578990305628967
+Random Forest,loan_to_income,0.27906976744186046,0.16046861831827472
+Random Forest,loan_to_income,0.3062366446578631,0.16572002626498628
+Random Forest,loan_to_income,0.33979270287108665,0.16855689345739333
+Random Forest,loan_to_income,0.3845523594053005,0.1713694891092756
+Random Forest,loan_to_income,0.4468246753246752,0.17428578402535935
+Random Forest,credit_history_months,53.0,0.15535229432890205
+Random Forest,credit_history_months,84.0,0.15376206832612044
+Random Forest,credit_history_months,103.0,0.1533466555678655
+Random Forest,credit_history_months,119.0,0.15332383243680578
+Random Forest,credit_history_months,132.0,0.15302938672478178
+Random Forest,credit_history_months,141.0,0.15267810452858852
+Random Forest,credit_history_months,151.0,0.15247959074939982
+Random Forest,credit_history_months,160.0,0.15223820096680393
+Random Forest,credit_history_months,170.0,0.1519023851600831
+Random Forest,credit_history_months,182.0,0.1516904797153877
+Random Forest,credit_history_months,194.0,0.15153642564207856
+Random Forest,credit_history_months,208.0,0.15125345595618284
+Random Forest,credit_history_months,224.0,0.15105353370910582
+Random Forest,credit_history_months,242.0,0.15078910861159606
+Random Forest,credit_history_months,264.0,0.15070452893980435
+Random Forest,credit_history_months,296.0,0.15087539746743758
+Random Forest,credit_history_months,337.0,0.15123835664773533
+Random Forest,credit_history_months,438.0,0.1533860774531964
+Random Forest,revol_util,5.6,0.1527459396896949
+Random Forest,revol_util,18.0,0.15184666033360422
+Random Forest,revol_util,25.84658823529412,0.15140034567129743
+Random Forest,revol_util,31.7,0.15117991987320564
+Random Forest,revol_util,36.1,0.15103363824704713
+Random Forest,revol_util,40.7,0.15107579255252324
+Random Forest,revol_util,44.9,0.15122244694206224
+Random Forest,revol_util,49.10305882352941,0.1515117595769742
+Random Forest,revol_util,52.834352941176434,0.15164564137936773
+Random Forest,revol_util,56.6,0.15167454116742166
+Random Forest,revol_util,60.4,0.15166096289031872
+Random Forest,revol_util,64.2,0.15170591214872942
+Random Forest,revol_util,68.5,0.1521617550091099
+Random Forest,revol_util,72.9,0.15220221958532462
+Random Forest,revol_util,77.7,0.15286161954632213
+Random Forest,revol_util,82.8,0.15330726219904392
+Random Forest,revol_util,88.48470588235287,0.15461587764907833
+Random Forest,revol_util,96.3,0.15734908648108697
+AdaBoost,int_rate,5.32,0.105206241713209
+AdaBoost,int_rate,6.89,0.13551691890331352
+AdaBoost,int_rate,7.69,0.1497804855028321
+AdaBoost,int_rate,8.18,0.1497804855028321
+AdaBoost,int_rate,9.16,0.1497804855028321
+AdaBoost,int_rate,9.8,0.1497804855028321
+AdaBoost,int_rate,10.78,0.14982928150277447
+AdaBoost,int_rate,11.47,0.15048025399013884
+AdaBoost,int_rate,11.99,0.15048025399013884
+AdaBoost,int_rate,12.49,0.15048025399013884
+AdaBoost,int_rate,12.99,0.15048025399013884
+AdaBoost,int_rate,13.66,0.15048025399013884
+AdaBoost,int_rate,14.31,0.15048025399013884
+AdaBoost,int_rate,15.1,0.15048025399013884
+AdaBoost,int_rate,15.99,0.1504713087915466
+AdaBoost,int_rate,17.27,0.1504713087915466
+AdaBoost,int_rate,18.75,0.1504713087915466
+AdaBoost,int_rate,22.2,0.16972589183972878
+AdaBoost,fico_score,662.0,0.15378120177508944
+AdaBoost,fico_score,667.0,0.15372367064418305
+AdaBoost,fico_score,672.0,0.15372367064418305
+AdaBoost,fico_score,677.0,0.15372367064418305
+AdaBoost,fico_score,682.0,0.15372367064418305
+AdaBoost,fico_score,687.0,0.15372367064418305
+AdaBoost,fico_score,692.0,0.15372367064418305
+AdaBoost,fico_score,697.0,0.15372367064418305
+AdaBoost,fico_score,702.0,0.15102186373308768
+AdaBoost,fico_score,707.0,0.15102186373308768
+AdaBoost,fico_score,712.0,0.15102186373308768
+AdaBoost,fico_score,722.0,0.14245740591360803
+AdaBoost,fico_score,732.0,0.14245740591360803
+AdaBoost,fico_score,747.0,0.14245740591360803
+AdaBoost,fico_score,782.0,0.1183277536119017
+AdaBoost,dti,2.688599999999999,0.14080791252322877
+AdaBoost,dti,6.13,0.14080791252322877
+AdaBoost,dti,8.11,0.14080791252322877
+AdaBoost,dti,9.82,0.14080791252322877
+AdaBoost,dti,11.28,0.14080791252322877
+AdaBoost,dti,12.62,0.14505807514658034
+AdaBoost,dti,13.98,0.14825133728265258
+AdaBoost,dti,15.26,0.14825133728265258
+AdaBoost,dti,16.56,0.14825133728265258
+AdaBoost,dti,17.78354117647059,0.14825133728265258
+AdaBoost,dti,19.16,0.14826177818478584
+AdaBoost,dti,20.52,0.14826177818478584
+AdaBoost,dti,21.98478823529412,0.1608000212197243
+AdaBoost,dti,23.67,0.1608000212197243
+AdaBoost,dti,25.4,0.16413744460086255
+AdaBoost,dti,27.53,0.16413744460086255
+AdaBoost,dti,30.133117647058814,0.16413744460086255
+AdaBoost,dti,34.87019999999999,0.16413744460086255
+AdaBoost,annual_inc,20141.835399999996,0.1553449399012882
+AdaBoost,annual_inc,30000.0,0.1553449399012882
+AdaBoost,annual_inc,35000.0,0.1553449399012882
+AdaBoost,annual_inc,40000.0,0.1553449399012882
+AdaBoost,annual_inc,44932.45294117646,0.1555409180089941
+AdaBoost,annual_inc,48000.0,0.15226157656171965
+AdaBoost,annual_inc,51696.0588235294,0.15226157656171965
+AdaBoost,annual_inc,55000.0,0.15226157656171965
+AdaBoost,annual_inc,60000.0,0.15226157656171965
+AdaBoost,annual_inc,65000.0,0.15226157656171965
+AdaBoost,annual_inc,70000.0,0.15218039860751567
+AdaBoost,annual_inc,75000.0,0.15218039860751567
+AdaBoost,annual_inc,80000.0,0.14815424019704115
+AdaBoost,annual_inc,87500.0,0.14375591557993428
+AdaBoost,annual_inc,96000.0,0.14375591557993428
+AdaBoost,annual_inc,110000.0,0.14375591557993428
+AdaBoost,annual_inc,130000.0,0.14375591557993428
+AdaBoost,annual_inc,192009.99999999977,0.14556083446461215
+AdaBoost,term_months,36.0,0.14633806682588643
+AdaBoost,term_months,60.0,0.18775483224208234
+AdaBoost,loan_to_income,0.03636363636363636,0.14808733477960218
+AdaBoost,loan_to_income,0.06666666666666667,0.14808733477960218
+AdaBoost,loan_to_income,0.08620689655172414,0.14808733477960218
+AdaBoost,loan_to_income,0.10063335046567697,0.14808733477960218
+AdaBoost,loan_to_income,0.11764705882352941,0.14808733477960218
+AdaBoost,loan_to_income,0.13333333333333333,0.14808733477960218
+AdaBoost,loan_to_income,0.1488095238095238,0.14808733477960218
+AdaBoost,loan_to_income,0.16470588235294117,0.14808733477960218
+AdaBoost,loan_to_income,0.18181818181818182,0.14808733477960218
+AdaBoost,loan_to_income,0.19943952062430323,0.14892214509876048
+AdaBoost,loan_to_income,0.21428571428571427,0.14892214509876048
+AdaBoost,loan_to_income,0.23333333333333334,0.14892214509876048
+AdaBoost,loan_to_income,0.25136363636363634,0.14892214509876048
+AdaBoost,loan_to_income,0.27906976744186046,0.14892214509876048
+AdaBoost,loan_to_income,0.3062366446578631,0.15787652068618058
+AdaBoost,loan_to_income,0.33979270287108665,0.16040364271215488
+AdaBoost,loan_to_income,0.3845523594053005,0.16040364271215488
+AdaBoost,loan_to_income,0.4468246753246752,0.16040364271215488
+AdaBoost,credit_history_months,53.0,0.14641745749742494
+AdaBoost,credit_history_months,84.0,0.14641745749742494
+AdaBoost,credit_history_months,103.0,0.14641745749742494
+AdaBoost,credit_history_months,119.0,0.151544821741969
+AdaBoost,credit_history_months,132.0,0.151544821741969
+AdaBoost,credit_history_months,141.0,0.151544821741969
+AdaBoost,credit_history_months,151.0,0.151544821741969
+AdaBoost,credit_history_months,160.0,0.151544821741969
+AdaBoost,credit_history_months,170.0,0.151544821741969
+AdaBoost,credit_history_months,182.0,0.151544821741969
+AdaBoost,credit_history_months,194.0,0.151544821741969
+AdaBoost,credit_history_months,208.0,0.151544821741969
+AdaBoost,credit_history_months,224.0,0.151544821741969
+AdaBoost,credit_history_months,242.0,0.151544821741969
+AdaBoost,credit_history_months,264.0,0.151544821741969
+AdaBoost,credit_history_months,296.0,0.151544821741969
+AdaBoost,credit_history_months,337.0,0.151544821741969
+AdaBoost,credit_history_months,438.0,0.151544821741969
+AdaBoost,revol_util,5.6,0.15046911892421666
+AdaBoost,revol_util,18.0,0.15046911892421666
+AdaBoost,revol_util,25.84658823529412,0.15046911892421666
+AdaBoost,revol_util,31.7,0.15046911892421666
+AdaBoost,revol_util,36.1,0.15046911892421666
+AdaBoost,revol_util,40.7,0.15046911892421666
+AdaBoost,revol_util,44.9,0.15046911892421666
+AdaBoost,revol_util,49.10305882352941,0.15046911892421666
+AdaBoost,revol_util,52.834352941176434,0.15046911892421666
+AdaBoost,revol_util,56.6,0.15046911892421666
+AdaBoost,revol_util,60.4,0.15046911892421666
+AdaBoost,revol_util,64.2,0.15046911892421666
+AdaBoost,revol_util,68.5,0.15046911892421666
+AdaBoost,revol_util,72.9,0.15046911892421666
+AdaBoost,revol_util,77.7,0.15046911892421666
+AdaBoost,revol_util,82.8,0.15046911892421666
+AdaBoost,revol_util,88.48470588235287,0.15242001669849128
+AdaBoost,revol_util,96.3,0.15242001669849128
+Gradient Boosting,int_rate,5.32,0.11496543809388628
+Gradient Boosting,int_rate,6.89,0.1235469722508833
+Gradient Boosting,int_rate,7.69,0.13462128971484266
+Gradient Boosting,int_rate,8.18,0.13462128971484266
+Gradient Boosting,int_rate,9.16,0.13908076934967684
+Gradient Boosting,int_rate,9.8,0.14839003413587154
+Gradient Boosting,int_rate,10.78,0.14871022669727915
+Gradient Boosting,int_rate,11.47,0.15484576980004167
+Gradient Boosting,int_rate,11.99,0.15413002367653061
+Gradient Boosting,int_rate,12.49,0.15389036085986496
+Gradient Boosting,int_rate,12.99,0.15999040877592832
+Gradient Boosting,int_rate,13.66,0.15930075364214621
+Gradient Boosting,int_rate,14.31,0.1562811741384752
+Gradient Boosting,int_rate,15.1,0.1562811741384752
+Gradient Boosting,int_rate,15.99,0.15575724119501247
+Gradient Boosting,int_rate,17.27,0.15703732163505077
+Gradient Boosting,int_rate,18.75,0.15943777146434207
+Gradient Boosting,int_rate,22.2,0.15783649433094638
+Gradient Boosting,fico_score,662.0,0.15866171420163583
+Gradient Boosting,fico_score,667.0,0.15501228212981477
+Gradient Boosting,fico_score,672.0,0.1551566181718834
+Gradient Boosting,fico_score,677.0,0.1554181412559496
+Gradient Boosting,fico_score,682.0,0.1554181412559496
+Gradient Boosting,fico_score,687.0,0.15423844425519545
+Gradient Boosting,fico_score,692.0,0.15202361066826547
+Gradient Boosting,fico_score,697.0,0.15195759347408486
+Gradient Boosting,fico_score,702.0,0.14984801006857817
+Gradient Boosting,fico_score,707.0,0.14716099971219318
+Gradient Boosting,fico_score,712.0,0.14620511112652568
+Gradient Boosting,fico_score,722.0,0.14388091044885043
+Gradient Boosting,fico_score,732.0,0.14388091044885043
+Gradient Boosting,fico_score,747.0,0.14350348576361566
+Gradient Boosting,fico_score,782.0,0.1356762749823109
+Gradient Boosting,dti,2.688599999999999,0.13867746548290552
+Gradient Boosting,dti,6.13,0.13867746548290552
+Gradient Boosting,dti,8.11,0.13867746548290552
+Gradient Boosting,dti,9.82,0.13867746548290552
+Gradient Boosting,dti,11.28,0.13867746548290552
+Gradient Boosting,dti,12.62,0.14296523591078125
+Gradient Boosting,dti,13.98,0.14471486374819442
+Gradient Boosting,dti,15.26,0.14633995956823953
+Gradient Boosting,dti,16.56,0.14780338233624055
+Gradient Boosting,dti,17.78354117647059,0.14780338233624055
+Gradient Boosting,dti,19.16,0.15026083700544168
+Gradient Boosting,dti,20.52,0.15522416542827117
+Gradient Boosting,dti,21.98478823529412,0.1624983082349024
+Gradient Boosting,dti,23.67,0.1624983082349024
+Gradient Boosting,dti,25.4,0.16374592571945012
+Gradient Boosting,dti,27.53,0.16384088351375703
+Gradient Boosting,dti,30.133117647058814,0.16601125912508144
+Gradient Boosting,dti,34.87019999999999,0.16763399578023574
+Gradient Boosting,annual_inc,20141.835399999996,0.16114485869817413
+Gradient Boosting,annual_inc,30000.0,0.16000984019976738
+Gradient Boosting,annual_inc,35000.0,0.1594118233541761
+Gradient Boosting,annual_inc,40000.0,0.1594118233541761
+Gradient Boosting,annual_inc,44932.45294117646,0.15749689501421277
+Gradient Boosting,annual_inc,48000.0,0.15679283873380387
+Gradient Boosting,annual_inc,51696.0588235294,0.15207944298253304
+Gradient Boosting,annual_inc,55000.0,0.15207944298253304
+Gradient Boosting,annual_inc,60000.0,0.15207944298253304
+Gradient Boosting,annual_inc,65000.0,0.14867415195997694
+Gradient Boosting,annual_inc,70000.0,0.14867415195997694
+Gradient Boosting,annual_inc,75000.0,0.14841184310904862
+Gradient Boosting,annual_inc,80000.0,0.148179415560877
+Gradient Boosting,annual_inc,87500.0,0.1436335470339431
+Gradient Boosting,annual_inc,96000.0,0.1436335470339431
+Gradient Boosting,annual_inc,110000.0,0.1436335470339431
+Gradient Boosting,annual_inc,130000.0,0.1436335470339431
+Gradient Boosting,annual_inc,192009.99999999977,0.14720264668326233
+Gradient Boosting,term_months,36.0,0.14731629119324904
+Gradient Boosting,term_months,60.0,0.18662199905971405
+Gradient Boosting,loan_to_income,0.03636363636363636,0.14481872012331348
+Gradient Boosting,loan_to_income,0.06666666666666667,0.15045919340125016
+Gradient Boosting,loan_to_income,0.08620689655172414,0.14434122927977147
+Gradient Boosting,loan_to_income,0.10063335046567697,0.14434122927977147
+Gradient Boosting,loan_to_income,0.11764705882352941,0.14478639191640372
+Gradient Boosting,loan_to_income,0.13333333333333333,0.14478639191640372
+Gradient Boosting,loan_to_income,0.1488095238095238,0.14478639191640372
+Gradient Boosting,loan_to_income,0.16470588235294117,0.14478639191640372
+Gradient Boosting,loan_to_income,0.18181818181818182,0.14716878123141522
+Gradient Boosting,loan_to_income,0.19943952062430323,0.150511391042829
+Gradient Boosting,loan_to_income,0.21428571428571427,0.150511391042829
+Gradient Boosting,loan_to_income,0.23333333333333334,0.150511391042829
+Gradient Boosting,loan_to_income,0.25136363636363634,0.15545008318060224
+Gradient Boosting,loan_to_income,0.27906976744186046,0.15600003239482405
+Gradient Boosting,loan_to_income,0.3062366446578631,0.15997932345577867
+Gradient Boosting,loan_to_income,0.33979270287108665,0.1618457633514516
+Gradient Boosting,loan_to_income,0.3845523594053005,0.1725590566563914
+Gradient Boosting,loan_to_income,0.4468246753246752,0.1725590566563914
+Gradient Boosting,credit_history_months,53.0,0.14479865108602472
+Gradient Boosting,credit_history_months,84.0,0.14563249715935406
+Gradient Boosting,credit_history_months,103.0,0.14939601827300156
+Gradient Boosting,credit_history_months,119.0,0.15128440742422322
+Gradient Boosting,credit_history_months,132.0,0.15227645389290853
+Gradient Boosting,credit_history_months,141.0,0.15311894807540913
+Gradient Boosting,credit_history_months,151.0,0.15311894807540913
+Gradient Boosting,credit_history_months,160.0,0.15279097662078583
+Gradient Boosting,credit_history_months,170.0,0.15275953334403292
+Gradient Boosting,credit_history_months,182.0,0.15275953334403292
+Gradient Boosting,credit_history_months,194.0,0.15275953334403292
+Gradient Boosting,credit_history_months,208.0,0.15275953334403292
+Gradient Boosting,credit_history_months,224.0,0.15275953334403292
+Gradient Boosting,credit_history_months,242.0,0.15275953334403292
+Gradient Boosting,credit_history_months,264.0,0.15252124920982493
+Gradient Boosting,credit_history_months,296.0,0.15252124920982493
+Gradient Boosting,credit_history_months,337.0,0.15252124920982493
+Gradient Boosting,credit_history_months,438.0,0.15305894962750374
+Gradient Boosting,revol_util,5.6,0.14813095033376222
+Gradient Boosting,revol_util,18.0,0.14813095033376222
+Gradient Boosting,revol_util,25.84658823529412,0.14813095033376222
+Gradient Boosting,revol_util,31.7,0.14844246275827205
+Gradient Boosting,revol_util,36.1,0.14844246275827205
+Gradient Boosting,revol_util,40.7,0.15011790698493208
+Gradient Boosting,revol_util,44.9,0.15011790698493208
+Gradient Boosting,revol_util,49.10305882352941,0.15011790698493208
+Gradient Boosting,revol_util,52.834352941176434,0.1510072623600478
+Gradient Boosting,revol_util,56.6,0.1509318653129073
+Gradient Boosting,revol_util,60.4,0.1509318653129073
+Gradient Boosting,revol_util,64.2,0.1520374896257569
+Gradient Boosting,revol_util,68.5,0.15207640478456477
+Gradient Boosting,revol_util,72.9,0.15207640478456477
+Gradient Boosting,revol_util,77.7,0.15207640478456477
+Gradient Boosting,revol_util,82.8,0.15199460359453823
+Gradient Boosting,revol_util,88.48470588235287,0.15502035773036854
+Gradient Boosting,revol_util,96.3,0.15610095994924328
+XGBoost,int_rate,5.32,0.14701326191425323
+XGBoost,int_rate,6.89,0.16371086239814758
+XGBoost,int_rate,7.69,0.16535553336143494
+XGBoost,int_rate,8.18,0.16448494791984558
+XGBoost,int_rate,9.16,0.16461823880672455
+XGBoost,int_rate,9.8,0.1675730049610138
+XGBoost,int_rate,10.78,0.1685694456100464
+XGBoost,int_rate,11.47,0.1611025035381317
+XGBoost,int_rate,11.99,0.15899111330509186
+XGBoost,int_rate,12.49,0.15604828298091888
+XGBoost,int_rate,12.99,0.15581758320331573
+XGBoost,int_rate,13.66,0.15122747421264648
+XGBoost,int_rate,14.31,0.1472967118024826
+XGBoost,int_rate,15.1,0.14662426710128784
+XGBoost,int_rate,15.99,0.14645197987556458
+XGBoost,int_rate,17.27,0.14540529251098633
+XGBoost,int_rate,18.75,0.14651215076446533
+XGBoost,int_rate,22.2,0.1461542695760727
+XGBoost,fico_score,662.0,0.16014079749584198
+XGBoost,fico_score,667.0,0.1563342660665512
+XGBoost,fico_score,672.0,0.1555979996919632
+XGBoost,fico_score,677.0,0.15527699887752533
+XGBoost,fico_score,682.0,0.15525202453136444
+XGBoost,fico_score,687.0,0.1540326476097107
+XGBoost,fico_score,692.0,0.15298360586166382
+XGBoost,fico_score,697.0,0.1520155370235443
+XGBoost,fico_score,702.0,0.14981119334697723
+XGBoost,fico_score,707.0,0.1467963457107544
+XGBoost,fico_score,712.0,0.14542557299137115
+XGBoost,fico_score,722.0,0.14359048008918762
+XGBoost,fico_score,732.0,0.14548325538635254
+XGBoost,fico_score,747.0,0.14744998514652252
+XGBoost,fico_score,782.0,0.13332131505012512
+XGBoost,dti,2.688599999999999,0.13750122487545013
+XGBoost,dti,6.13,0.13492412865161896
+XGBoost,dti,8.11,0.1373155266046524
+XGBoost,dti,9.82,0.1388561874628067
+XGBoost,dti,11.28,0.13913710415363312
+XGBoost,dti,12.62,0.1415524035692215
+XGBoost,dti,13.98,0.14441454410552979
+XGBoost,dti,15.26,0.14799810945987701
+XGBoost,dti,16.56,0.14962294697761536
+XGBoost,dti,17.78354117647059,0.1506301611661911
+XGBoost,dti,19.16,0.15247127413749695
+XGBoost,dti,20.52,0.15414287149906158
+XGBoost,dti,21.98478823529412,0.16172362864017487
+XGBoost,dti,23.67,0.1635899394750595
+XGBoost,dti,25.4,0.16742706298828125
+XGBoost,dti,27.53,0.16979753971099854
+XGBoost,dti,30.133117647058814,0.17098574340343475
+XGBoost,dti,34.87019999999999,0.1759730875492096
+XGBoost,annual_inc,20141.835399999996,0.1642524152994156
+XGBoost,annual_inc,30000.0,0.16402292251586914
+XGBoost,annual_inc,35000.0,0.16126002371311188
+XGBoost,annual_inc,40000.0,0.16056296229362488
+XGBoost,annual_inc,44932.45294117646,0.15897203981876373
+XGBoost,annual_inc,48000.0,0.15678223967552185
+XGBoost,annual_inc,51696.0588235294,0.15435129404067993
+XGBoost,annual_inc,55000.0,0.15396548807621002
+XGBoost,annual_inc,60000.0,0.1558241993188858
+XGBoost,annual_inc,65000.0,0.15260910987854004
+XGBoost,annual_inc,70000.0,0.15266399085521698
+XGBoost,annual_inc,75000.0,0.15101772546768188
+XGBoost,annual_inc,80000.0,0.14915333688259125
+XGBoost,annual_inc,87500.0,0.1398138403892517
+XGBoost,annual_inc,96000.0,0.1407916247844696
+XGBoost,annual_inc,110000.0,0.14257220923900604
+XGBoost,annual_inc,130000.0,0.14480534195899963
+XGBoost,annual_inc,192009.99999999977,0.1635417640209198
+XGBoost,term_months,36.0,0.14761565625667572
+XGBoost,term_months,60.0,0.1926904022693634
+XGBoost,loan_to_income,0.03636363636363636,0.13348397612571716
+XGBoost,loan_to_income,0.06666666666666667,0.14118479192256927
+XGBoost,loan_to_income,0.08620689655172414,0.14281927049160004
+XGBoost,loan_to_income,0.10063335046567697,0.1430395096540451
+XGBoost,loan_to_income,0.11764705882352941,0.14472632110118866
+XGBoost,loan_to_income,0.13333333333333333,0.1418420672416687
+XGBoost,loan_to_income,0.1488095238095238,0.1422596275806427
+XGBoost,loan_to_income,0.16470588235294117,0.14282476902008057
+XGBoost,loan_to_income,0.18181818181818182,0.14584723114967346
+XGBoost,loan_to_income,0.19943952062430323,0.1497388780117035
+XGBoost,loan_to_income,0.21428571428571427,0.15021251142024994
+XGBoost,loan_to_income,0.23333333333333334,0.1538735181093216
+XGBoost,loan_to_income,0.25136363636363634,0.15644116699695587
+XGBoost,loan_to_income,0.27906976744186046,0.15907321870326996
+XGBoost,loan_to_income,0.3062366446578631,0.16337361931800842
+XGBoost,loan_to_income,0.33979270287108665,0.16754120588302612
+XGBoost,loan_to_income,0.3845523594053005,0.17462465167045593
+XGBoost,loan_to_income,0.4468246753246752,0.1788012683391571
+XGBoost,credit_history_months,53.0,0.14556962251663208
+XGBoost,credit_history_months,84.0,0.14410409331321716
+XGBoost,credit_history_months,103.0,0.14636234939098358
+XGBoost,credit_history_months,119.0,0.15312427282333374
+XGBoost,credit_history_months,132.0,0.1542043834924698
+XGBoost,credit_history_months,141.0,0.15308548510074615
+XGBoost,credit_history_months,151.0,0.1548754870891571
+XGBoost,credit_history_months,160.0,0.1568712741136551
+XGBoost,credit_history_months,170.0,0.15705037117004395
+XGBoost,credit_history_months,182.0,0.15715022385120392
+XGBoost,credit_history_months,194.0,0.15715783834457397
+XGBoost,credit_history_months,208.0,0.15690648555755615
+XGBoost,credit_history_months,224.0,0.15660974383354187
+XGBoost,credit_history_months,242.0,0.15633147954940796
+XGBoost,credit_history_months,264.0,0.15525758266448975
+XGBoost,credit_history_months,296.0,0.15553154051303864
+XGBoost,credit_history_months,337.0,0.15663476288318634
+XGBoost,credit_history_months,438.0,0.15850503742694855
+XGBoost,revol_util,5.6,0.14658322930335999
+XGBoost,revol_util,18.0,0.14879222214221954
+XGBoost,revol_util,25.84658823529412,0.14862339198589325
+XGBoost,revol_util,31.7,0.14933474361896515
+XGBoost,revol_util,36.1,0.14901643991470337
+XGBoost,revol_util,40.7,0.15076935291290283
+XGBoost,revol_util,44.9,0.15032635629177094
+XGBoost,revol_util,49.10305882352941,0.15156079828739166
+XGBoost,revol_util,52.834352941176434,0.15393371880054474
+XGBoost,revol_util,56.6,0.153605118393898
+XGBoost,revol_util,60.4,0.15364107489585876
+XGBoost,revol_util,64.2,0.15440633893013
+XGBoost,revol_util,68.5,0.15492667257785797
+XGBoost,revol_util,72.9,0.1548447608947754
+XGBoost,revol_util,77.7,0.15706878900527954
+XGBoost,revol_util,82.8,0.15925034880638123
+XGBoost,revol_util,88.48470588235287,0.1623452752828598
+XGBoost,revol_util,96.3,0.1664537936449051
+LightGBM,int_rate,5.32,0.15026957979567135
+LightGBM,int_rate,6.89,0.16058122673042363
+LightGBM,int_rate,7.69,0.15993954879754646
+LightGBM,int_rate,8.18,0.1614017422315658
+LightGBM,int_rate,9.16,0.16156662463916213
+LightGBM,int_rate,9.8,0.1640766119479511
+LightGBM,int_rate,10.78,0.1631841698822817
+LightGBM,int_rate,11.47,0.15767435207578717
+LightGBM,int_rate,11.99,0.15641435223534206
+LightGBM,int_rate,12.49,0.15394167948592774
+LightGBM,int_rate,12.99,0.15325532535722478
+LightGBM,int_rate,13.66,0.1508927623312194
+LightGBM,int_rate,14.31,0.14820798668588922
+LightGBM,int_rate,15.1,0.14648488688695152
+LightGBM,int_rate,15.99,0.14659547616473637
+LightGBM,int_rate,17.27,0.14725025425233956
+LightGBM,int_rate,18.75,0.14625040838017767
+LightGBM,int_rate,22.2,0.1491794093409894
+LightGBM,fico_score,662.0,0.1597116325509049
+LightGBM,fico_score,667.0,0.15645715897938767
+LightGBM,fico_score,672.0,0.15549747727346866
+LightGBM,fico_score,677.0,0.1549544738337904
+LightGBM,fico_score,682.0,0.1550327144610071
+LightGBM,fico_score,687.0,0.15413896328323143
+LightGBM,fico_score,692.0,0.1531241659262357
+LightGBM,fico_score,697.0,0.1518939199105429
+LightGBM,fico_score,702.0,0.15051376021081941
+LightGBM,fico_score,707.0,0.14730710883208914
+LightGBM,fico_score,712.0,0.14670565921307643
+LightGBM,fico_score,722.0,0.1440138500340938
+LightGBM,fico_score,732.0,0.14533941709118758
+LightGBM,fico_score,747.0,0.1473462949149702
+LightGBM,fico_score,782.0,0.1265067997004856
+LightGBM,dti,2.688599999999999,0.13568054769554627
+LightGBM,dti,6.13,0.13539509136608313
+LightGBM,dti,8.11,0.1377387749025734
+LightGBM,dti,9.82,0.13835845648365308
+LightGBM,dti,11.28,0.13895944118718606
+LightGBM,dti,12.62,0.1401843591207451
+LightGBM,dti,13.98,0.14404123691745555
+LightGBM,dti,15.26,0.14798900772252732
+LightGBM,dti,16.56,0.1499604568949621
+LightGBM,dti,17.78354117647059,0.15097731614834212
+LightGBM,dti,19.16,0.15258496252502765
+LightGBM,dti,20.52,0.15484284779145382
+LightGBM,dti,21.98478823529412,0.16132823043426933
+LightGBM,dti,23.67,0.16347214883285355
+LightGBM,dti,25.4,0.16722274136050264
+LightGBM,dti,27.53,0.16857868939486653
+LightGBM,dti,30.133117647058814,0.17054786305004707
+LightGBM,dti,34.87019999999999,0.1763000390800202
+LightGBM,annual_inc,20141.835399999996,0.16450994586495285
+LightGBM,annual_inc,30000.0,0.1644765893710835
+LightGBM,annual_inc,35000.0,0.1623098405702137
+LightGBM,annual_inc,40000.0,0.16118892424099468
+LightGBM,annual_inc,44932.45294117646,0.1589059006936716
+LightGBM,annual_inc,48000.0,0.15656199768120577
+LightGBM,annual_inc,51696.0588235294,0.1543466504023877
+LightGBM,annual_inc,55000.0,0.15396413704374026
+LightGBM,annual_inc,60000.0,0.15406441231308962
+LightGBM,annual_inc,65000.0,0.15228886451743104
+LightGBM,annual_inc,70000.0,0.15171964832696444
+LightGBM,annual_inc,75000.0,0.15067584008473772
+LightGBM,annual_inc,80000.0,0.1494415838149057
+LightGBM,annual_inc,87500.0,0.14075847427365845
+LightGBM,annual_inc,96000.0,0.14261107098630393
+LightGBM,annual_inc,110000.0,0.14317678638550163
+LightGBM,annual_inc,130000.0,0.14513445185813198
+LightGBM,annual_inc,192009.99999999977,0.15960199715949033
+LightGBM,term_months,36.0,0.14771645533533428
+LightGBM,term_months,60.0,0.18673849154076552
+LightGBM,loan_to_income,0.03636363636363636,0.13618608754838107
+LightGBM,loan_to_income,0.06666666666666667,0.14083085288053018
+LightGBM,loan_to_income,0.08620689655172414,0.14330788110094514
+LightGBM,loan_to_income,0.10063335046567697,0.1442901326124532
+LightGBM,loan_to_income,0.11764705882352941,0.14562905105408777
+LightGBM,loan_to_income,0.13333333333333333,0.14610762870536798
+LightGBM,loan_to_income,0.1488095238095238,0.14296889724765854
+LightGBM,loan_to_income,0.16470588235294117,0.1440677699233912
+LightGBM,loan_to_income,0.18181818181818182,0.1454358740880635
+LightGBM,loan_to_income,0.19943952062430323,0.15118301067013978
+LightGBM,loan_to_income,0.21428571428571427,0.15175695010638804
+LightGBM,loan_to_income,0.23333333333333334,0.15403626211725852
+LightGBM,loan_to_income,0.25136363636363634,0.157015536999231
+LightGBM,loan_to_income,0.27906976744186046,0.15983848988727398
+LightGBM,loan_to_income,0.3062366446578631,0.16541620275666405
+LightGBM,loan_to_income,0.33979270287108665,0.16797475892338995
+LightGBM,loan_to_income,0.3845523594053005,0.17400865511445565
+LightGBM,loan_to_income,0.4468246753246752,0.1783509355331583
+LightGBM,credit_history_months,53.0,0.1465085768029955
+LightGBM,credit_history_months,84.0,0.14577088854211132
+LightGBM,credit_history_months,103.0,0.14898655833278232
+LightGBM,credit_history_months,119.0,0.1539339370233862
+LightGBM,credit_history_months,132.0,0.1552795501335223
+LightGBM,credit_history_months,141.0,0.1536982122648651
+LightGBM,credit_history_months,151.0,0.15448836662166626
+LightGBM,credit_history_months,160.0,0.15709337512099286
+LightGBM,credit_history_months,170.0,0.15723285653786878
+LightGBM,credit_history_months,182.0,0.15733189167490327
+LightGBM,credit_history_months,194.0,0.15724264357078943
+LightGBM,credit_history_months,208.0,0.15651712429834513
+LightGBM,credit_history_months,224.0,0.15674230243981538
+LightGBM,credit_history_months,242.0,0.15621394957311388
+LightGBM,credit_history_months,264.0,0.15641045896427527
+LightGBM,credit_history_months,296.0,0.15616264682696362
+LightGBM,credit_history_months,337.0,0.15586417822369109
+LightGBM,credit_history_months,438.0,0.15908643458084326
+LightGBM,revol_util,5.6,0.1458744524617096
+LightGBM,revol_util,18.0,0.14875532491516258
+LightGBM,revol_util,25.84658823529412,0.15011724007076976
+LightGBM,revol_util,31.7,0.14949841183731405
+LightGBM,revol_util,36.1,0.14961174599685637
+LightGBM,revol_util,40.7,0.15041639784373362
+LightGBM,revol_util,44.9,0.1506751662052176
+LightGBM,revol_util,49.10305882352941,0.15163715584260207
+LightGBM,revol_util,52.834352941176434,0.1527139822567237
+LightGBM,revol_util,56.6,0.15275066028339157
+LightGBM,revol_util,60.4,0.1528492372363008
+LightGBM,revol_util,64.2,0.15341920702477452
+LightGBM,revol_util,68.5,0.15379452776849184
+LightGBM,revol_util,72.9,0.15373319611332648
+LightGBM,revol_util,77.7,0.15584006002991194
+LightGBM,revol_util,82.8,0.15620079450998733
+LightGBM,revol_util,88.48470588235287,0.15873798737049621
+LightGBM,revol_util,96.3,0.16321169957796092
+CatBoost,int_rate,5.32,0.11576030901385942
+CatBoost,int_rate,6.89,0.12773267814959222
+CatBoost,int_rate,7.69,0.14225924839263918
+CatBoost,int_rate,8.18,0.14498096705114322
+CatBoost,int_rate,9.16,0.15421664938632393
+CatBoost,int_rate,9.8,0.15800336293575137
+CatBoost,int_rate,10.78,0.16198095375909807
+CatBoost,int_rate,11.47,0.15787573485556133
+CatBoost,int_rate,11.99,0.1622512684379396
+CatBoost,int_rate,12.49,0.1604812002619934
+CatBoost,int_rate,12.99,0.15954796515266248
+CatBoost,int_rate,13.66,0.15778521901215495
+CatBoost,int_rate,14.31,0.15308059457286374
+CatBoost,int_rate,15.1,0.15032356014602435
+CatBoost,int_rate,15.99,0.15144272258611705
+CatBoost,int_rate,17.27,0.15284334631772822
+CatBoost,int_rate,18.75,0.1563829717462716
+CatBoost,int_rate,22.2,0.15531826786682676
+CatBoost,fico_score,662.0,0.16181680985920796
+CatBoost,fico_score,667.0,0.15763418435193197
+CatBoost,fico_score,672.0,0.15663191601020354
+CatBoost,fico_score,677.0,0.15629707317559732
+CatBoost,fico_score,682.0,0.15639239691980295
+CatBoost,fico_score,687.0,0.1552152501233836
+CatBoost,fico_score,692.0,0.15133390839363806
+CatBoost,fico_score,697.0,0.14977525685687829
+CatBoost,fico_score,702.0,0.14922002376156923
+CatBoost,fico_score,707.0,0.1481295707293892
+CatBoost,fico_score,712.0,0.147023359555834
+CatBoost,fico_score,722.0,0.14536985003278585
+CatBoost,fico_score,732.0,0.1432028896358438
+CatBoost,fico_score,747.0,0.14458775581618497
+CatBoost,fico_score,782.0,0.12412970254070248
+CatBoost,dti,2.688599999999999,0.1370256977182776
+CatBoost,dti,6.13,0.13665638651064396
+CatBoost,dti,8.11,0.1373764049731981
+CatBoost,dti,9.82,0.13753303060363686
+CatBoost,dti,11.28,0.13931438634768603
+CatBoost,dti,12.62,0.14138939029997238
+CatBoost,dti,13.98,0.14328019362071828
+CatBoost,dti,15.26,0.14554669025925798
+CatBoost,dti,16.56,0.1483199352612262
+CatBoost,dti,17.78354117647059,0.15140405252236827
+CatBoost,dti,19.16,0.15282120290817722
+CatBoost,dti,20.52,0.15645337840651843
+CatBoost,dti,21.98478823529412,0.1609554950379973
+CatBoost,dti,23.67,0.16375674155144107
+CatBoost,dti,25.4,0.16664163445317365
+CatBoost,dti,27.53,0.16980116184325703
+CatBoost,dti,30.133117647058814,0.17067381760333433
+CatBoost,dti,34.87019999999999,0.17585706514528415
+CatBoost,annual_inc,20141.835399999996,0.16328352232882157
+CatBoost,annual_inc,30000.0,0.16547588722212386
+CatBoost,annual_inc,35000.0,0.15998885892086398
+CatBoost,annual_inc,40000.0,0.15968344563431242
+CatBoost,annual_inc,44932.45294117646,0.15811104710228446
+CatBoost,annual_inc,48000.0,0.15687151884979647
+CatBoost,annual_inc,51696.0588235294,0.15549050931740885
+CatBoost,annual_inc,55000.0,0.1540973431334196
+CatBoost,annual_inc,60000.0,0.152793752341694
+CatBoost,annual_inc,65000.0,0.15275958475910942
+CatBoost,annual_inc,70000.0,0.1519669482501557
+CatBoost,annual_inc,75000.0,0.14997657957490174
+CatBoost,annual_inc,80000.0,0.1500178098267303
+CatBoost,annual_inc,87500.0,0.14355326143896147
+CatBoost,annual_inc,96000.0,0.14295445936116288
+CatBoost,annual_inc,110000.0,0.1432043315354615
+CatBoost,annual_inc,130000.0,0.14373988705258395
+CatBoost,annual_inc,192009.99999999977,0.15676939514987615
+CatBoost,term_months,36.0,0.14720383424852618
+CatBoost,term_months,60.0,0.1967088082133919
+CatBoost,loan_to_income,0.03636363636363636,0.13838775589865587
+CatBoost,loan_to_income,0.06666666666666667,0.14324315698984896
+CatBoost,loan_to_income,0.08620689655172414,0.14511961459225373
+CatBoost,loan_to_income,0.10063335046567697,0.14511961459225373
+CatBoost,loan_to_income,0.11764705882352941,0.14551824764745186
+CatBoost,loan_to_income,0.13333333333333333,0.14522795978446193
+CatBoost,loan_to_income,0.1488095238095238,0.1435828698101698
+CatBoost,loan_to_income,0.16470588235294117,0.14610397392258304
+CatBoost,loan_to_income,0.18181818181818182,0.1497025119954899
+CatBoost,loan_to_income,0.19943952062430323,0.1509292492838357
+CatBoost,loan_to_income,0.21428571428571427,0.15095259733734837
+CatBoost,loan_to_income,0.23333333333333334,0.15261302547687017
+CatBoost,loan_to_income,0.25136363636363634,0.15553681720596668
+CatBoost,loan_to_income,0.27906976744186046,0.15742971332794153
+CatBoost,loan_to_income,0.3062366446578631,0.16185914429038337
+CatBoost,loan_to_income,0.33979270287108665,0.16396071747182941
+CatBoost,loan_to_income,0.3845523594053005,0.17081798891040084
+CatBoost,loan_to_income,0.4468246753246752,0.17332809467378243
+CatBoost,credit_history_months,53.0,0.14518127169696327
+CatBoost,credit_history_months,84.0,0.1489917983222756
+CatBoost,credit_history_months,103.0,0.15103500768855707
+CatBoost,credit_history_months,119.0,0.15551564941296506
+CatBoost,credit_history_months,132.0,0.15603406097551278
+CatBoost,credit_history_months,141.0,0.1554007913712139
+CatBoost,credit_history_months,151.0,0.15603560297552493
+CatBoost,credit_history_months,160.0,0.15668593651043056
+CatBoost,credit_history_months,170.0,0.15674520198386102
+CatBoost,credit_history_months,182.0,0.15752560185580988
+CatBoost,credit_history_months,194.0,0.1575340675907034
+CatBoost,credit_history_months,208.0,0.15732679404233468
+CatBoost,credit_history_months,224.0,0.157597398987673
+CatBoost,credit_history_months,242.0,0.1576038452047081
+CatBoost,credit_history_months,264.0,0.15722023727303608
+CatBoost,credit_history_months,296.0,0.15699376963955286
+CatBoost,credit_history_months,337.0,0.15722286480584804
+CatBoost,credit_history_months,438.0,0.15775545428549329
+CatBoost,revol_util,5.6,0.1498925575310056
+CatBoost,revol_util,18.0,0.15024902916803987
+CatBoost,revol_util,25.84658823529412,0.15050305213192233
+CatBoost,revol_util,31.7,0.1516632384441091
+CatBoost,revol_util,36.1,0.15162275049893134
+CatBoost,revol_util,40.7,0.15243996669943358
+CatBoost,revol_util,44.9,0.15095630170074378
+CatBoost,revol_util,49.10305882352941,0.15188594780610773
+CatBoost,revol_util,52.834352941176434,0.1523611964864893
+CatBoost,revol_util,56.6,0.1528237543606126
+CatBoost,revol_util,60.4,0.1528021562202574
+CatBoost,revol_util,64.2,0.15335924810215518
+CatBoost,revol_util,68.5,0.15382740265149902
+CatBoost,revol_util,72.9,0.15493043542882048
+CatBoost,revol_util,77.7,0.15668189619021936
+CatBoost,revol_util,82.8,0.1571942453076151
+CatBoost,revol_util,88.48470588235287,0.16061120884147975
+CatBoost,revol_util,96.3,0.16373746329290614
